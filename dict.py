@@ -39,6 +39,17 @@ data = {
 
 data['age'] = '35'
 data.update({"email":"vasimrp2@gmail.com"})
-data.update({"child": ["Alishan", "Hasan"]})
+data.update({"child": ["Alishan", "Hasan"]}) # to add 
+data.pop("email") # to remove the key and value
+
+# Get all keys from dict
+for x in data.keys():
+    print(x)
+
+# Get all values from dict
+for v in data.values():
+    print(v)
+
+# Get key and value 
 for key,value in data.items():
     print(key,":",value)
