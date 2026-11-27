@@ -39,6 +39,6 @@ data = {
 
 data['age'] = '35'
 data.update({"email":"vasimrp2@gmail.com"})
-data.update({"colors": ["red", "white", "blue"]})
+data.update({"child": ["Alishan", "Hasan"]})
 for key,value in data.items():
     print(key,":",value)
