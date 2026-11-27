@@ -38,6 +38,7 @@ data = {
 }
 
 data['age'] = '35'
-print(data)
+data.update({"email":"vasimrp2@gmail.com"})
+data.update({"colors": ["red", "white", "blue"]})
 for key,value in data.items():
     print(key,":",value)
